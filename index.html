@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kuruthi Kavi | Tamil Poetry Blog</title>
+    <meta name="description" content="A beautiful collection of Tamil and English poems.">
+    <!-- Placeholder Favicon -->
+    <link rel="icon" type="image/png" href="img-src/favicon.png">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Mukta+Malar:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- 
+       GLOBAL CSS STYLES 
+       In React+Tailwind, we keep CSS minimal. These are the global defaults.
+    -->
+    <style>
+        :root {
+            --bg-body: #f9fafb;
+            --text-body: #111827;
+        }
+        
+        body { 
+            font-family: 'Inter', sans-serif; 
+            background-color: var(--bg-body);
+            color: var(--text-body);
+            overflow-x: hidden;
+        }
+        
+        /* Font overrides for Tamil Content - applied widely */
+        .font-tamil { 
+            font-family: 'Arial Unicode MS', 'Mukta Malar', sans-serif; 
+            line-height: 1.8;
+        }
+        
+        /* 3D Perspective for Book Covers */
+        .perspective-1000 {
+            perspective: 1000px;
+        }
+        
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+        
+        /* Dark Mode Overrides */
+        .dark body {
+            background-color: #000000; /* Pitch black for better contrast with red */
+            color: #f3f4f6;
+        }
+        .dark ::-webkit-scrollbar-thumb { background: #7f1d1d; } /* Red scrollbar in dark mode */
+        
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in {
+            animation: fadeIn 0.5s ease-out forwards;
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react-router-dom": "https://aistudiocdn.com/react-router-dom@^7.9.6",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.555.0"
+  }
+}
+</script>
+</head>
+<body class="transition-colors duration-300">
+    <div id="root"></div>
+<script type="module" src="index.tsx"></script>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>

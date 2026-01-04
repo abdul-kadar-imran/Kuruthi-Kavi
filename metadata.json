@@ -1,0 +1,5 @@
+{
+  "name": "kuruthi-kavi",
+  "description": "A responsive React application for browsing Tamil and English poems with a modern UI, dark mode, and infinite scrolling.",
+  "requestFramePermissions": []
+}

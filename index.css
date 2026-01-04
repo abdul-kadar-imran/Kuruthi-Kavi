@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary-50: #fef2f2;
+  --color-primary-100: #fee2e2;
+  --color-primary-500: #ef4444;
+  --color-primary-600: #dc2626;
+  --color-primary-800: #991b1b;
+  --color-primary-900: #7f1d1d;
+
+  --font-family-sans: 'Inter', system-ui, sans-serif;
+  --font-family-tamil: 'Arial Unicode MS', 'Mukta Malar', sans-serif;
+}
+
+.dark {
+  color-scheme: dark;
+}
+
